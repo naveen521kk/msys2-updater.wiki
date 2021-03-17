@@ -23,3 +23,7 @@ Here are the list of supported keys and explanation of what it is
 - `name` - Base name of the package, something like `mingw-w64-python-jinja`, usually this will be folder name where the `PKGBUILD` lies.
 - `vendored` - `true` or `false` - Is there are any extra dependency that should be added to the `PKGBUILD`? For example, something that comes with an extras parameter with pip. In that case set it to `true` else it is `false`.
 - `vendored_deps` - If `vendored` is true one then it is read. This must be a list of dependencies that must added other than found in PyPI. For example, [`python-build`](https://github.com/naveen521kk/msys2-updator/blob/main/packages/mingw-w64-python-build.json) has `virtualenv` in this place.
+You may need to edit the JSON file as per the details above.
+2. Name the json file as `<base-name>.json`.
+3. Make a fork of this Repository and add the JSON file you created to [packages folder](https://github.com/naveen521kk/msys2-updator/tree/main/packages).
+4. Make a PR and hope it will be merged.
